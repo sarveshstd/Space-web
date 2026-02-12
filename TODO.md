@@ -1,0 +1,25 @@
+# TODO List for 3D Interactive Universe Website
+
+- [x] Create /universe-website folder
+- [x] Create index.html with basic structure, canvas, and script includes
+- [x] Create style.css for dark theme, glassmorphism panels, and responsive design
+- [x] Create main.js with Three.js setup, scene, camera, renderer
+- [x] Add starfield using BufferGeometry
+- [x] Add planets with textures, orbits, and glow effects
+- [x] Implement OrbitControls for drag/swipe rotation
+- [x] Add scroll zoom functionality
+- [x] Implement Raycaster for planet clicks and hover glow
+- [x] Add click to zoom into planet and show content panel
+- [x] Add shooting stars animation
+- [x] Add floating particle stars
+- [x] Add optional background music with toggle
+- [x] Ensure responsive canvas resizing
+- [x] Optimize performance (limit geometry, use requestAnimationFrame)
+- [x] Create /assets folder and add space-music.mp3 placeholder
+- [x] Test website on desktop and mobile
+- [x] Final polish and comments in code
+- [x] Fix GSAP casing bug in main.js (GSAP to gsap)
+- [x] Change planets to yellow and red colors
+- [x] Add images as floating elements in space with low opacity
+- [x] Add rotation to floating images
+- [x] Test website for floating images and planet colors

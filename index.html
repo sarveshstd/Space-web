@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Universe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <div id="content-panel" class="hidden">
+        <div class="panel-content">
+            <h2 id="panel-title">Section Title</h2>
+            <p id="panel-text">Section content goes here.</p>
+            <button id="close-panel">Close</button>
+        </div>
+    </div>
+    <div id="autoplay-overlay">
+        <div class="overlay-content">
+            <h1>Tap to Enter Universe</h1>
+            <p>Click anywhere to start your journey</p>
+        </div>
+    </div>
+    <button id="music-toggle">
+        <div class="equalizer">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </button>
+    <audio id="background-music" loop>
+        <source src="assets/tvk-bgm.mp3.mpeg" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
